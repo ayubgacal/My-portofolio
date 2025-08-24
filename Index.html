@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{
+  font-family: arial,sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f9;
+  color: #333;
+}
+header{
+  background: #4caf50;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+nav{
+  background: #333;
+  padding: 10px;
+  text-align: center;
+}
+nav a{
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+nav a :hover{
+  color: #4caf50;
+}
+section{
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+.project{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px1fr));
+  gap: 20px;
+}
+.card{
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0,1.);
+  text-align: center;
+}
+.card h3{
+  margin-top:0;
+  color: #4caf50;
+}
+footer{
+  background: #333;
+  color: white;
+  text-align: center;
+  padding:15px 0 ;
+  margin-top: 30px;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Portfolio</h1>
+    <p>Welcome to my personal website</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! My name is ayub. I am learning HTML and CSS, and this is my first portfolio website. I love coding and want to become a web developer.</p>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Project 1</h3>
+        <p>Simple HTML page design.</p>
+      </div>
+      <div class="card">
+        <h3>Project 2</h3>
+        <p>Portfolio website using HTML & CSS.</p>
+      </div>
+      <div class="card">
+        <h3>Project 3</h3>
+        <p>Practice forms and tables.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:example@gmail.com">example@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 My Portfolio. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
